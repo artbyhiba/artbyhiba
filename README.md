@@ -7,7 +7,4 @@
 ## 📫 How to Reach Me
 - **LinkedIn:** linkedin.com/in/hiba-naeem-  
 - **GitHub:** github.com/artbyhiba 
-
----
-
-⭐ Feel free to explore my repositories to see my projects, reports, and documentation.
+- **Instagram:** instagram.com/art_by_hiba
