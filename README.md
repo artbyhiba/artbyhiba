@@ -1,30 +1,9 @@
 # Hi, I’m Hiba Naeem 👋
-
 ---
-
-## 👩‍💻 What I Do
-- Digital Twin Engineering 
-- FPGA and embedded systems projects  
-- Automation and robotics
-- Exploring data visualization and cloud-based tools
-- Matlab/Simulink Simulations 
-
----
-
-## 🔭 What I’m Currently Working On
-- FPGA and robotics system–related projects  
-- Expanding skills in embedded programming    
-
----
-
-## 🛠 Tools & Technologies
-- **Hardware & Embedded:** FPGA (Intel MAX 10), Verilog, VHDL  
-- **Simulation & Design:** MATLAB, Multisim, ModelSim  
-- **Data & Platforms:** Salesforce, basic data visualization tools  
-- **Documentation:** GitHub, technical reports, project presentations  
-
----
-
+- I'm a second year Master's student at [ KIT ](https://www.kit.edu/)
+- Currently working as a Werkstudent at the [IAI](https://www.iai.kit.edu/english/index.php).
+- Exploring the fields of Robotics, Energy, and Artificial Intelligence (AI).
+- Passionate about learning, innovation, and developing technologies that create a positive impact on society.
 ## 📫 How to Reach Me
 - **LinkedIn:** linkedin.com/in/hiba-naeem-  
 - **GitHub:** github.com/artbyhiba 
